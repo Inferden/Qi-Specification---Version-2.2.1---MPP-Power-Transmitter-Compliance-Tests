@@ -695,7 +695,7 @@ The information contained herein is believed to be accurate as of the date of pu
 14.1.8 MPP.PTX.FOD.MPLA2\_BEFOREPOWER\_FO\_PRESENT\_RFO3.TC1 314  
 14.1.9 MPP.PTX.FOD.MPLA2.BEFOREPOWER\_RESPONSE\_VALID\_DEVICE\_THROTTLE.TC1 317
 
-14.1.10 MPP.PTX.FOD.MPLA2.BEFOREPOWER\_RESPONSE\_VALID\_DEVICE\_NOT\_ THROTTLE.TC1 322
+14.1.10 MPP.PTX.FOD.MPLA2.BEFOREPOWER\_RESPONSE\_VALID\_DEVICE\_NOT\_THROTTLE.TC1 322
 
 14.2 In-power transfer test 327
 
@@ -872,7 +872,7 @@ EXAMPLE: The text string “WPC” is stored in a six-byte fields as the sequenc
 
 In many instances, the Qi Specification refers to a data packet using the following shorthand notation: <MNEMONIC>/<modifier>
 
-In this notation, <MNEMONIC> refers to the data packet's mnemonic defined in the Qi Specification, Communications Protocol, and <modifier> refers to a particular value in a field of the data packet. The definitions of the data packets in the Qi Specification,Communications Protocol, list the meanings of the modifiers.
+In this notation, <MNEMONIC> refers to the data packet's mnemonic defined in the Qi Specification, Communications Protocol, and <modifier> refers to a particular value in a field of the data packet. The definitions of the data packets in the Qi Specification, Communications Protocol, list the meanings of the modifiers.
 
 For example, EPT/cc refers to an End Power Transfer data packet having its End Power Transfer code field set to 0x01.
 
@@ -949,7 +949,7 @@ l Thermal Management: A method of controlling the temperature of PTx and PRx pro
 
 The tests defined in this document are intended to determine compliance of a Power Transmitter Product to the MPP Specification. A pre-requisite for MPP Compliance tests is that the PTx complies with the BPP Compliance tests.
 
-Execution of the compliance tests for a Power Transmitter Product requires the use of a Test Power Receiver as defined in Qi Specification, MPP Power Transmitter Test Tools. This Qi Specification,MPP Power Transmitter Compliance Tests document defines the required and optional compliance tests for Power Transmitter Products. The applicability of these tests depends on the capabilities of the product being tested. This is explicitly indicated in the definition of each test. Some tests are marked as optional and are applicable only if the documentation of the product that is being tested indicates that it supports the option.
+Execution of the compliance tests for a Power Transmitter Product requires the use of a Test Power Receiver as defined in Qi Specification, MPP Power Transmitter Test Tools. This Qi Specification, MPP Power Transmitter Compliance Tests document defines the required and optional compliance tests for Power Transmitter Products. The applicability of these tests depends on the capabilities of the product being tested. This is explicitly indicated in the definition of each test. Some tests are marked as optional and are applicable only if the documentation of the product that is being tested indicates that it supports the option.
 
 This compliance test guarantees MPP devices interoperability within the state space of 2 mm radius, 2 mm zaxis separation from the center of the PTx coil (or active area). Implementations may operate outside this minimum state space, so test cases for FO heating requirements include testing over the full active area and z axis separations (which may be greater than the minimum state space) that the implementation supports.
 
@@ -1467,7 +1467,7 @@ $R _ { \mathbf { R } \mathbf { X } } ^ { \prime }$ RRX
 l $\pmb { L } _ { \mathbf { M } }$  
 l $\mathbf { { \mathit { R } } _ { M } }$
 
-NOTE: Refer to the Measurement Procedure described in the MPP Power Transmitter Test Toolsfor details on how to perform the measurements.
+NOTE: Refer to the Measurement Procedure described in the MPP Power Transmitter Test Tools for details on how to perform the measurements.
 
 3. Calculate the magnetic and resistive coupling terms using the following equations:
 
@@ -1499,7 +1499,7 @@ The PTxDUT and TPR are mated at the (2, 2) position.
 
 ## Pass
 
-The test passes if all LQK parameters are within the magnetic boundaries defined in TMBX201, TMBX202, TMBX203, TMBX204,TMBX205, TMBX207, and TMBX210 in the MPP System book.
+The test passes if all LQK parameters are within the magnetic boundaries defined in TMBX201, TMBX202, TMBX203, TMBX204, TMBX205, TMBX207, and TMBX210 in the MPP System book.
 
 ## 6.2 TMBX300/02 - MPP.PTX.LQK\_Measurement
 
@@ -1670,7 +1670,7 @@ The test fails if any of the above parameters are outside the limits.
 
 ## 6.4.1 Purpose
 
-The purpose of this test is to verify that the PTx magnetic coupling (  ), when placed manually on the TPR coil, is withink the limit at r=2 mm.
+The purpose of this test is to verify that the PTx magnetic coupling (  ), when placed manually on the TPR coil, is within the limit at r=2 mm.
 
 ## 6.4.2 Applicability
 
@@ -1714,7 +1714,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.3, Maximum Coupling meas
 1. Perform TMBX300/02 - MPP.PTX.LQK\_Measurement at $z = 0$ mm and x, y = (2 mm, 0), (-2 mm, 0), (0, 2 mm), (0, - 2 mm).  
 2. Get the average magnetic coupling and record it as $\pmb { k } ^ { ( \mathrm { a v g } ) }$ .  
 3. Manually place the TPR on the PTxDUT interface surface. Release the TPR when a snapping feedback is observed.  
-4. Record coupling measurements using the LCR Meter and the sequence described in theTMBX300/02 - MPP.PTX.LQK\_Measurement test procedure.  
+4. Record coupling measurements using the LCR Meter and the sequence described in the TMBX300/02 - MPP.PTX.LQK\_Measurement test procedure.  
 5. Separate the PTxDUT and the TPR.  
 6. Repeat steps 3 to 5 until the procedure has been carried out 10 times with a horizontal approach, and 10 times with a vertical approach relative to the PTx coil surface (a total of 20 times).
 
@@ -2309,7 +2309,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 
 l Operating frequency of PTx, record as fop. Measure frequency as average value over 16 cycles. · Operating frequency of PTx, record as fop. Measure frequency as average value over 16 cycles.
 
-l Rectifier voltage, Vrect\_ping360 ·Rectifier voltage,Vrect\_ping360
+l Rectifier voltage, Vrect\_ping360 ·Rectifier voltage, Vrect\_ping360
 
 ## 7.6.5 Test results
 
@@ -2720,7 +2720,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 4. Disable the TPR ILIM loop.  
 5. Wait up to maximum of 60 seconds or until control stabilises.  
 6. Configure the TPR to "New condition", $\mathrm { V _ { r e c t \_ t a r g e t } } = 1 2 \ : \mathrm { V } ,$ Load = 625 mA.  
-7. Record as the time it takes from start of load ramp until TPR control stabilizes.ixce\_stable
+7. Record as the time it takes from start of load ramp until TPR control stabilizes. txce\_stable
 
 ## 9.2.5 Test Result
 
@@ -2825,7 +2825,7 @@ none
 
 Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing using Signal Strength
 
-<table><tr><td>Position #</td><td>Radius to centre (mm)</td><td>Distance between PRx and PTx Surface (mm)</td><td>Note</td></tr><tr><td>1</td><td>0</td><td> $z_{max\_gain}$ defined byMPP.PTX.POW.MAX_GAIN_SWEEP test</td><td></td></tr><tr><td>2</td><td>4</td><td>3</td><td>low K positions</td></tr></table>
+<table><tr><td>Position #</td><td>Radius to centre (mm)</td><td>Distance between PRx and PTx Surface (mm)</td><td>Note</td></tr><tr><td>1</td><td>0</td><td> $z_{max\_gain}$ defined by MPP.PTX.POW.MAX_GAIN_SWEEP test</td><td></td></tr><tr><td>2</td><td>4</td><td>3</td><td>low K positions</td></tr></table>
 
 ## 9.4.4 Test Procedure
 
@@ -3337,7 +3337,7 @@ l TPR Prect ≥ 14.7 W
 
 ## 9.12.1 Purpose
 
-The purpose of this test is to verify the values populated in the MODEXCAP packet This test verifies Power Modes Spec 1.
+The purpose of this test is to verify the values populated in the MODEXCAP packet. This test verifies Power Modes Spec 1.
 
 ## 9.12.2 Applicability
 
@@ -3464,7 +3464,7 @@ h. Wait for control to stabilise
 
 i. Send the GET[INV] data packet. Record the PTxDUT response INV[Vinv] as INV1
 
-j. Record Vrect as ½ectl
+j. Record Vrect as $V _ { \mathrm { r e c t 1 } }$
 
 k. Calculate G \_ $\begin{array} { r } { G _ { 1 } = \frac { V _ { \mathrm { r e c t 1 } } } { \mathbf { I N V 1 } } } \end{array}$
 
@@ -3506,7 +3506,7 @@ $$
 (P _ {\text { rect\_2 } + \text { ref2 }}) / \text { refl } / G _ {2}
 $$
 
-14. Calculate $P _ { \mathrm { r e c t 1 } }$ using the following formula:\_cal
+14. Calculate $P _ { \mathrm { r e c t 1 \_ c a l } }$ using the following formula:
 
 $$
 \min (A, \max (B, [ \operatorname{ref1} * G _ {1} * G 4 _ {\mathrm{C0}} - \operatorname{ref2} ]))
@@ -4196,7 +4196,7 @@ c. For each individual FSK packet or Response Pattern, prepare an eye diagram us
 6. Evaluate the Eye Diagram Measurements of the MPP Response Pattern against the below thresholds. If all thresholds are satisfied, set $\mathtt { M P P r e s p o n s e } _ { \mathtt { p a s s } } = \mathtt { t r u e } ;$ otherwise set MPPresponse $_ { \mathrm { p a s s } } = \mathrm { f a l s e }$  
 7. Evaluate the Eye Diagram Measurements all other FSK packets or Response Patterns individually against the below thresholds. Count the number of individual FSK packets and/or Response Patterns which satisfy all thresholds and the total number of individual FSK packets and/or Response Patterns as $\Nu _ { \mathrm { p a s s } }$ and $\mathrm { \Delta N _ { t o t a l } , }$ respectively.
 
-<table><tr><td colspan="4">MPP.PTX.PHY.FSK_MOD.TC1 Test Limits</td></tr><tr><td>Measured Quantity</td><td>Limits for MPP Response</td><td>Limits for XID, ECAP, PLAP</td><td>Unit</td></tr><tr><td>fop</td><td colspan="2">359.46 ≤ fop≤ 360.54</td><td>kHz</td></tr><tr><td>μLO-μHI</td><td colspan="2">-56.8- ≤ (μLO-μHI)≤ -46.2</td><td>ns</td></tr><tr><td>SNR</td><td colspan="2">≥ 15</td><td>dB</td></tr><tr><td>μt2 - μt1</td><td>Not evaluated</td><td>63 ≤ (μt2 - μt1) ≤ 65</td><td>cycles</td></tr><tr><td>σt1</td><td rowspan="2">Not evaluated</td><td rowspan="2">≤ 2</td><td rowspan="2">cycles</td></tr><tr><td>σt2</td></tr></table>
+<table><tr><td colspan="4">MPP.PTX.PHY.FSK_MOD.TC1 Test Limits</td></tr><tr><td>Measured Quantity</td><td>Limits for MPP Response</td><td>Limits for XID, ECAP, PLAP</td><td>Unit</td></tr><tr><td>fop</td><td colspan="2">359.46 ≤ fop≤ 360.54</td><td>kHz</td></tr><tr><td>μLO-μHI</td><td colspan="2">-56.8 ≤ (μLO-μHI) ≤ -46.2</td><td>ns</td></tr><tr><td>SNR</td><td colspan="2">≥ 15</td><td>dB</td></tr><tr><td>μt2 - μt1</td><td>Not evaluated</td><td>63 ≤ (μt2 - μt1) ≤ 65</td><td>cycles</td></tr><tr><td>σt1</td><td rowspan="2">Not evaluated</td><td rowspan="2">≤ 2</td><td rowspan="2">cycles</td></tr><tr><td>σt2</td></tr></table>
 
 ## NOTES:
 
@@ -4268,7 +4268,7 @@ l The cycle length of the Power Signal
 2. Beginning 1.75 ms after the end of the CFG data packet, where the reference time for the end of the CFG packet is defined as the edge at the centre of the final STOP bit, measure the frequency $\mathrm { f _ { o p } }$ of the Power Signal averaged over 128 cycles of the Power Signal  
 3. Capture the MPP Response Pattern:
 
-a. For a period of 40 ms, measure the cycle length (i.e. period) of the Power Signal $\mathrm { T } _ { \mathrm { C \_ r a w } }$ with a resolution of 2ns or better  
+a. For a period of 40 ms, measure the cycle length (i.e. period) of the Power Signal $\mathrm { T } _ { \mathrm { C \_ r a w } }$ with a resolution of 2 ns or better  
 b. Apply a 16-sample Moving Average filter to $\mathrm { T _ { C \_ r a w } }$ to yield a filtered signal $\mathrm { T _ { C , f i l t } }$  
 c. Prepare an eye diagram per Eye Diagram Measurement Defaults, with UI = 256 cycles and other settings per default.
 
@@ -4282,7 +4282,7 @@ c. Prepare an eye diagram per Eye Diagram Measurement Defaults​
 6. Evaluate the Eye Diagram Measurements of the MPP Response Pattern against the below thresholds. If all thresholds are satisfied, set $\mathtt { M P P r e s p o n s e } _ { \mathtt { p a s s } } = \mathtt { t r u e } ;$ otherwise set MPPresponse $_ { \mathrm { p a s s } } = \mathrm { f a l s e }$  
 7. Evaluate the Eye Diagram Measurements of all other FSK packets or Response Patterns individually against the below thresholds. Count the number of individual FSK packets and/or Response Patterns which satisfy all thresholds and the total number of individual FSK packets and/or Response Patterns as $\Nu _ { \mathrm { p a s s } }$ and $\mathrm { \Delta N _ { t o t a l } , }$ respectively.
 
-<table><tr><td colspan="4">MPP.PTX.PHY.FSK_MOD.TC3 Test Limits</td></tr><tr><td>Measured Quantity</td><td>Limits for MPP Response</td><td>Limits for XID packet</td><td>Unit</td></tr><tr><td> $f_{op}$ </td><td colspan="2">127.5 ≤  $f_{op}$ ≤ 128.5</td><td>kHz</td></tr><tr><td> $\mu_{HI}-\mu_{LO}$ </td><td colspan="2">139 ns ≤ ( $\mu_{HI}-\mu_{LO}$ )≤ 153ns</td><td>ns</td></tr><tr><td>SNR</td><td colspan="2">≥ 20</td><td>dB</td></tr><tr><td> $\mu_{t2} - \mu_1$ </td><td>Not evaluated</td><td>63 ≤ ( $\mu_{t2} - \mu_1$ ) ≤ 65</td><td>cycles</td></tr><tr><td> $\sigma_{t1}$ </td><td rowspan="2">Not evaluated</td><td rowspan="2">≤ 2</td><td rowspan="2">cycles</td></tr><tr><td> $\sigma_{t2}$ </td></tr></table>
+<table><tr><td colspan="4">MPP.PTX.PHY.FSK_MOD.TC3 Test Limits</td></tr><tr><td>Measured Quantity</td><td>Limits for MPP Response</td><td>Limits for XID packet</td><td>Unit</td></tr><tr><td> $f_{op}$ </td><td colspan="2">127.5 ≤  $f_{op}$ ≤ 128.5</td><td>kHz</td></tr><tr><td> $\mu_{HI}-\mu_{LO}$ </td><td colspan="2">139 ns ≤ ( $\mu_{HI}-\mu_{LO}$ )≤ 153 ns</td><td>ns</td></tr><tr><td>SNR</td><td colspan="2">≥ 20</td><td>dB</td></tr><tr><td> $\mu_{t2} - \mu_1$ </td><td>Not evaluated</td><td>63 ≤ ( $\mu_{t2} - \mu_1$ ) ≤ 65</td><td>cycles</td></tr><tr><td> $\sigma_{t1}$ </td><td rowspan="2">Not evaluated</td><td rowspan="2">≤ 2</td><td rowspan="2">cycles</td></tr><tr><td> $\sigma_{t2}$ </td></tr></table>
 
 ## NOTES:
 
@@ -4423,7 +4423,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 2. Let the TPR ramp load power to Prect\_ target1={MODEXCAP[LPM Potential Load Power]} and Vrect\_ target1= {MODEXCAP[LPM Ref1]}  
 3. Wait until control stabilises  
 4. For 1 minute record the Prect and Vrect values from the transmitted PLA\_2 data packets and record their average values as Prect1 and Vrect1 respectively.  
-5. Let TPR ramp downto Prect\_target2=1W and Vrect\_target2 = Default TPR Vrect\_target (see Load and Vrect settings section of the MPP Power Transmitter Test Tools book)  
+5. Let TPR ramp down to Prect\_target2=1W and Vrect\_target2 = Default TPR Vrect\_target (see Load and Vrect settings section of the MPP Power Transmitter Test Tools book)  
 6. Wait until control stabilises  
 7. For 1 minute record the Prect and Vrect values from the transmitted PLA\_2 data packets and record their average values as Prect2 and Vrect2 respectively.
 
@@ -4442,7 +4442,7 @@ l Vrect2 = Vrect\_target2 ±0.25 V
 
 Modify the test settings and steps as per the table below for each additional test.
 
-<table><tr><td>Test Name</td><td>Differences from the default configuration</td><td>Positioning (r, z)</td><td>Step 2Prect_target1 and Vrect_target1</td></tr><tr><td colspan="4">Load Modulation</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P1</td><td>TPR PMpreference = LPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP LPMPotential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P1</td><td>TPR PMpreference = NPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP NPMPotential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P1</td><td>TPR PMpreference = HPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP HPMPotential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P1</td><td>TPR PMpreference = CPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP CPMPotential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P2</td><td>TPR PMpreference = LPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP LPMPotential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P2</td><td>TPR PMpreference = NPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP NPMPotential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P2</td><td>TPR PMpreference = HPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP HPMPotential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P2</td><td>TPR PMpreference = CPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP CPMPotential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P3</td><td>TPR PMpreference = LPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP LPM Potential Power, 15W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P3</td><td>TPR PMpreference = NPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP NPM Potential Power, 15W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P3</td><td>TPR PMpreference = HPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP HPM Potential Power, 15W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P3</td><td>TPR PMpreference = CPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP CPM Potential Power, 15W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P4</td><td>TPR PMpreference = LPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP LPM Potential Power, 5W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P4</td><td>TPR PMpreference = NPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAPNPM Potential Power, 5W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P4</td><td>TPR PMpreference = HPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP HPM Potential Power, 5W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P4</td><td>TPRPMpreference = CPMDo not perform Gain MeasurementSet MSR[AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP Potential Power, 5W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td colspan="4">Capacitive Modulation</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P1</td><td>TPR cap modulation, PMpreference = LPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP LPM Potential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P1</td><td>TPR cap modulation, PMpreference = NPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP NPM Potential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P1</td><td>TPR cap modulation, PMpreference = HPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP HPM Potential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P1</td><td>TPR cap modulation, PMpreference = CPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP CPM Potential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P2</td><td>TPR cap modulation, PMpreference = LPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP LPM Potential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P2</td><td>TPR cap modulation, PMpreference = NPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP NPM Potential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P2</td><td>TPR cap modulation, PMpreference = HPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP HPM Potential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P2</td><td>TPR cap modulation, PMpreference = CPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP CPM Potential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P3</td><td>TPR cap modulation, PMpreference = LPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP LPM Potential Power, 15W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P3</td><td>TPR cap modulation, PMpreference = NPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP NPM Potential Power, 15W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P3</td><td>TPR cap modulation, PMpreference = HPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP HPM Potential Power, 15W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P3</td><td>TPR cap modulation, PMpreference = CPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP CPM Potential Power, 15W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P4</td><td>TPR cap modulation, PMpreference = LPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP LPM Potential Power, 5W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P4</td><td>TPR cap modulation, PMpreference = NPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP NPM Potential Power, 5W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P4</td><td>TPR cap modulation, PMpreference = HPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP HPM Potential Power, 5W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P4</td><td>TPR cap modulation, PMpreference = CPMDo not perform Gain MeasurementSet MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP CPM Potential Power, 5W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr></table>
+<table><tr><td>Test Name</td><td>Differences from the default configuration</td><td>Positioning (r, z)</td><td>Step 2Prect_target1 and Vrect_target1</td></tr><tr><td colspan="4">Load Modulation</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P1</td><td>TPR PMpreference = LPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP LPM Potential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P1</td><td>TPR PMpreference = NPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP NPM Potential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P1</td><td>TPR PMpreference = HPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP HPM Potential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P1</td><td>TPR PMpreference = CPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP CPM Potential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P2</td><td>TPR PMpreference = LPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP LPM Potential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P2</td><td>TPR PMpreference = NPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP NPM Potential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P2</td><td>TPR PMpreference = HPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP HPM Potential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P2</td><td>TPR PMpreference = CPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP CPM Potential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P3</td><td>TPR PMpreference = LPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP LPM Potential Power, 15W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P3</td><td>TPR PMpreference = NPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP NPM Potential Power, 15W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P3</td><td>TPR PMpreference = HPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP HPM Potential Power, 15W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P3</td><td>TPR PMpreference = CPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODEXCAP CPM Potential Power, 15W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_LPM_P4</td><td>TPR PMpreference = LPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP LPM Potential Power, 5W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_NPM_P4</td><td>TPR PMpreference = NPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP NPM Potential Power, 5W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_HPM_P4</td><td>TPR PMpreference = HPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP HPM Potential Power, 5W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CPM_P4</td><td>TPR PMpreference = CPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP Potential Power, 5W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td colspan="4">Capacitive Modulation</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P1</td><td>TPR cap modulation, PMpreference = LPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP LPM Potential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P1</td><td>TPR cap modulation, PMpreference = NPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP NPM Potential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P1</td><td>TPR cap modulation, PMpreference = HPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP HPM Potential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P1</td><td>TPR cap modulation, PMpreference = CPM</td><td>(0, 0)</td><td>Prect_target1 = MODEXCAP CPM Potential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P2</td><td>TPR cap modulation, PMpreference = LPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP LPM Potential Power, Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P2</td><td>TPR cap modulation, PMpreference = NPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP NPM Potential Power, Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P2</td><td>TPR cap modulation, PMpreference = HPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP HPM Potential Power, Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P2</td><td>TPR cap modulation, PMpreference = CPM</td><td>(0, 2)</td><td>Prect_target1 = MODEXCAP CPM Potential Power, Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P3</td><td>TPR cap modulation, PMpreference = LPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP LPM Potential Power, 15W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P3</td><td>TPR cap modulation, PMpreference = NPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP NPM Potential Power, 15W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P3</td><td>TPR cap modulation, PMpreference = HPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP HPM Potential Power, 15W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P3</td><td>TPR cap modulation, PMpreference = CPM</td><td>(2, 2)</td><td>Prect_target1 = min(MODECAP CPM Potential Power, 15W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_LPM_P4</td><td>TPR cap modulation, PMpreference = LPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP LPM Potential Power, 5W), Vrect_target1 = MODEXCAP[LPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_NPM_P4</td><td>TPR cap modulation, PMpreference = NPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP NPM Potential Power, 5W), Vrect_target1 = MODEXCAP[NPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_HPM_P4</td><td>TPR cap modulation, PMpreference = HPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODECAP HPM Potential Power, 5W), Vrect_target1 = MODEXCAP[HPM Ref1]</td></tr><tr><td>MPP.PTX.PHY.ASK_DEMOD_CAP_CPM_P4</td><td>TPR cap modulation, PMpreference = CPM<br>Do not perform Gain Measurement<br>Set MSR [AUX=0] in 128 kHz and 360 kHz negotiation phase</td><td>(3, 3)</td><td>Prect_target1 = min(MODEXCAP CPM Potential Power, 5W), Vrect_target1 = MODEXCAP[CPM Ref1]</td></tr></table>
 
 ## 12. Compliance with communications protocol requirements
 
@@ -5138,7 +5138,7 @@ NOTE: Although the TPR is set not to respond to the first Digital Ping, the test
 
 ## Pass:
 
-The test passes if and only if the PTxDUT replies PTx Error Status:value = 1 to TPR's GET[Error Status] and sends an FSK-NAK respond to TPR's SRQ/en and then terminate the Power signal in $\mathrm { t } _ { \mathrm { t e r m i n a t e } } \leq 2 8 \mathrm { m s } .$ .
+The test passes if and only if the PTxDUT replies PTx Error Status: value = 1 to TPR's GET[Error Status] and sends an FSK-NAK respond to TPR's SRQ/en and then terminate the Power signal in $\mathrm { t } _ { \mathrm { t e r m i n a t e } } \leq 2 8 \mathrm { m s } .$ .
 
 ## OR
 
@@ -5160,7 +5160,7 @@ Refer to Section 3.6, Inconclusive tests for a list of conditions that would re
 
 Repeat MPP.PTX.CPX.NEG.ERROR\_STATUS.TC1 except steps 9 and 10 changes, details in the table below.
 
-<table><tr><td>Test Name</td><td>steps 7 &amp; 8</td></tr><tr><td>MPP.PTX.CPX.NEG.ERROR_STATUS.TC2</td><td>7. After receiving the PTx Error status, set the TPR to terminate negotiation by sending EPT/rst.8. PTx is expected to remove power signal within  $t_{terminate}$ .</td></tr></table>
+<table><tr><td>Test Name</td><td>steps 7 &amp; 8</td></tr><tr><td>MPP.PTX.CPX.NEG.ERROR_STATUS.TC2</td><td>7. After receiving the PTx Error status, set the TPR to terminate negotiation by sending EPT/rst.<br>8. PTx is expected to remove power signal within  $t_{terminate}$ .</td></tr></table>
 
 ## 12.3.2 MPP.PTX.CPX.NEG.ERROR\_STATUS\_RESET
 
@@ -5196,7 +5196,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 ## 12.3.2.4 Test Procedure
 
 1. Set the TPR not to respond to a first Digital Ping at 128 kHz.  
-NOTE: Although the TPR is set not to respond to the first Digital Ping, the test tool shall still use the Signal Strength Value of the first Digital Ping as part of the Active Referencing procedure (seeSection 3.5.1, Active Referencing using Signal Strength ).  
+NOTE: Although the TPR is set not to respond to the first Digital Ping, the test tool shall still use the Signal Strength Value of the first Digital Ping as part of the Active Referencing procedure (see Section 3.5.1, Active Referencing using Signal Strength ).  
 2. The PTxDUT is expected to send another Digital Ping at 128 kHz.  
 3. Set the TPR to respond to a second Digital Ping with SIG, ID, MPP-XID and CFG packets.  
 4. If the PTxDUT sends a MPP or ACK response (after CFG), this test is finished.  
@@ -6289,8 +6289,8 @@ Refer to the table in the additional tests section.
 
 12.3.19.6 Additional Tests
 
-<table><tr><td>Test Name</td><td>Step 6.2</td><td>Pass Criteria</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC1</td><td>SRQ/verSel[Major Version = 2, Minor Version = 2]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC2</td><td>SRQ/verSel[Major Version = 2, Minor Version = 1]</td><td>The PTxDUT responds NAK or ND to SRQ/verSelThe PTxDUT responds NAK to SRQ/enNOTE:PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC3</td><td>SRQ/verSel[Major Version = 2, Minor Version = 0]</td><td>The PTxDUT responds NAK or ND to SRQ/verSelThe PTxDUT responds NAK to SRQ/enNOTE:PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC4</td><td>SRQ/verSel[Major Version = 2, Minor Version = 3]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC5</td><td>SRQ/verSel[Major Version = 2, Minor Version = 4]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC6</td><td>SRQ/verSel[Major Version = 2, Minor Version = 5]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC7</td><td>SRQ/verSel[Major Version = 3, Minor Version = 0]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC8</td><td>SRQ/verSel[Major Version = 3, Minor Version = 1]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC9</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr>
-<tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC10</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7 WPrect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td colspan="3">*The Major Version.Minor Version shall be 2.2 or higher.</td></tr></table>
+<table><tr><td>Test Name</td><td>Step 6.2</td><td>Pass Criteria</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC1</td><td>SRQ/verSel[Major Version = 2, Minor Version = 2]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC2</td><td>SRQ/verSel[Major Version = 2, Minor Version = 1]</td><td>The PTxDUT responds NAK or ND to SRQ/verSel<br>The PTxDUT responds NAK to SRQ/en<br>NOTE: PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC3</td><td>SRQ/verSel[Major Version = 2, Minor Version = 0]</td><td>The PTxDUT responds NAK or ND to SRQ/verSel<br>The PTxDUT responds NAK to SRQ/en<br>NOTE: PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC4</td><td>SRQ/verSel[Major Version = 2, Minor Version = 3]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC5</td><td>SRQ/verSel[Major Version = 2, Minor Version = 4]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC6</td><td>SRQ/verSel[Major Version = 2, Minor Version = 5]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC7</td><td>SRQ/verSel[Major Version = 3, Minor Version = 0]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC8</td><td>SRQ/verSel[Major Version = 3, Minor Version = 1]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC9</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr>
+<tr><td>MPP.PTX.NEG.RESTRICTED_PROTOCOL_VERSION.TC10</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the full mode 360 kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7 W<br>Prect_2 ≥ PTxDUT ECAP [Potential Load Power] -2%<br>In step 8.8 the PTxDUT responds ACK to SRQ/pla [PLA_ID=2]<br>In step 8.17 the PTxDUT responds NAK to SRQ/pla [PLA_ID=0]</td></tr><tr><td colspan="3">*The Major Version.Minor Version shall be 2.2 or higher.</td></tr></table>
 
 ## 12.3.20 MPP.PTX.CPX.NEG.PROTOCOL\_VERSION.TC1
 
@@ -6387,7 +6387,7 @@ Refer to the table in the additional tests section.
 
 12.3.20.6 Additional Tests
 
-<table><tr><td>Test Name</td><td>Step 3.2</td><td>Pass Criteria</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC1</td><td>SRQ/verSel[Major Version = 2, Minor Version = 2]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Precet_1Precet_1 ≥ 14.7WPrecet_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC2</td><td>SRQ/verSel[Major Version = 2, Minor Version = 1]</td><td>The PTxDUT responds NAK or ND to SRQ/verSelThe PTxDUT responds NAK to SRQ/enNOTE:PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC3</td><td>SRQ/verSel[Major Version = 2, Minor Version = 0]</td><td>The PTxDUT responds NAK or ND to SRQ/verSelThe PTxDUT responds NAK to SRQ/enNOTE:PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC4</td><td>SRQ/verSel[Major Version = 2, Minor Version = 3]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Precet_1Precet_1 ≥ 14.7WPrecet_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.15 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC5</td><td>SRQ/verSel[Major Version = 2, Minor Version = 4]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7WPrect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC6</td><td>SRQ/verSel[Major Version = 2, Minor Version = 5]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7WPrect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.18 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC7</td><td>SRQ/verSel[Major Version = 3, Minor Version = 0]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7WPrect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.16 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC8</td><td>SRQ/verSel[Major Version = 3, Minor Version = 1]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7WPrect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC9</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7WPrect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]In step 6.17the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC10</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the 360kHz negotiation phaseThe PTxDUT responds ACK to all SRQ/enThe TPR is able to ramp up to Prect_1Prect_1 ≥ 14.7WPrect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%In step 6.9 the PTxDUT respondsACK to SRQ/pla[PLA_ID=2]In step 617 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td colspan="3">*The Major Version.Minor Version shall be 2.2 or higher.</td></tr></table>
+<table><tr><td>Test Name</td><td>Step 3.2</td><td>Pass Criteria</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC1</td><td>SRQ/verSel[Major Version = 2, Minor Version = 2]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC2</td><td>SRQ/verSel[Major Version = 2, Minor Version = 1]</td><td>The PTxDUT responds NAK or ND to SRQ/verSel<br>The PTxDUT responds NAK to SRQ/en<br>NOTE: PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC3</td><td>SRQ/verSel[Major Version = 2, Minor Version = 0]</td><td>The PTxDUT responds NAK or ND to SRQ/verSel<br>The PTxDUT responds NAK to SRQ/en<br>NOTE: PTxDUT may choose to interrupt power and restart from ping phase</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC4</td><td>SRQ/verSel[Major Version = 2, Minor Version = 3]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.15 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC5</td><td>SRQ/verSel[Major Version = 2, Minor Version = 4]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC6</td><td>SRQ/verSel[Major Version = 2, Minor Version = 5]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.18 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC7</td><td>SRQ/verSel[Major Version = 3, Minor Version = 0]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.16 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC8</td><td>SRQ/verSel[Major Version = 3, Minor Version = 1]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC9</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td>MPP.PTX.CPX.NEG.PROTOCOL_VERSION.TC10</td><td>SRQ/verSel[Major Version=*Randomly Generated, Minor Version=*Randomly Generated]</td><td>The TPR successfully completes the 360kHz negotiation phase<br>The PTxDUT responds ACK to all SRQ/en<br>The TPR is able to ramp up to Prect_1<br>Prect_1 ≥ 14.7W<br>Prect_2 ≥ PTxDUT ECAP[Potential Load Power] -2%<br>In step 6.9 the PTxDUT responds ACK to SRQ/pla[PLA_ID=2]<br>In step 6.17 the PTxDUT responds NAK to SRQ/pla[PLA_ID=0]</td></tr><tr><td colspan="3">*The Major Version.Minor Version shall be 2.2 or higher.</td></tr></table>
 
 ## 12.4 Power Transfer Phase Tests
 
@@ -6603,7 +6603,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 ## 12.4.4.4 Test Procedure
 
 1. Let the system proceed to the negotiation phase.  
-2. Set the TPR to send SRQ/pch with a value of 100 ms upon entering negotiation phase The PTxDUT is expected to respond with ACK.  
+2. Set the TPR to send SRQ/pch with a value of 100 ms upon entering negotiation phase. The PTxDUT is expected to respond with ACK.  
 3. Let the system proceed to the power transfer phase.  
 4. After the target load is reached, measure $\mathrm { U } _ { \mathrm { r } { 0 } 1 }$ at (16 ±1) ms before the start of each XCE = −60 data packet.  
 5. Measure $\mathrm { U } _ { \mathrm { r } { 0 } 2 }$ at $( 2 1 + 1 0 0 ) = 1 2 1$ ms from the end of the ASK XCE = −60 data packet.
@@ -6979,14 +6979,14 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 
 1. Let the TPR respond to digital pings.  
 2. At Digital Ping 128 kHz, set the TPR to request MPP restricted mode by sending XID Restricted bit set to "1".  
-3. The PTxDUT is expected cited to remove power signal and reping at 360 kHz.  
+3. The PTxDUT is expected to remove power signal and reping at 360 kHz.  
 4. At Digital Ping 360 kHz, set the TPR to request MPP restricted mode by sending XID Restricted bit set to $" 1 "$ and send $\mathrm { P C H } = 2 0 ~ \mathrm { m } s $ .  
 5. Let the system proceed to the power transfer phase.  
 6. The PTxDUT is expected to send MPP pattern within $\mathrm { t _ { r e s p o n s e } }$ after every CE packet.  
 7. After the target load is reached, wait until control stabilises.  
 8. Set the TPR to request renegotiation to MPP Full mode by sending NEGO after the MPP pattern.  
 9. The PTxDUT is expected to ACK the NEGO.  
-10. Setthe TPR to send ECAP, GET[ECAP], GET[PLAP], PLAP, and SRQ/pch with a value of 5 ms,  
+10. Set the TPR to send ECAP, GET[ECAP], GET[PLAP], PLAP, and SRQ/pch with a value of 5 ms,  
 11. The PTxDUT is expected to ACK TPR's ECAP, TPR's PLAP, and SRQ/pch, and send corresponding reply to TPR's GET[ECAP] & GET[PLAP].  
 12. Let system proceed to MPP Full Mode power transfer without removing the power signal.  
 13. Measure Uro. Uro expected to remain above 7 V (pk-pk).
@@ -7226,7 +7226,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 ## 12.4.14.4 Test Procedure
 
 1. Let the system proceed to the MPP Full Mode power transfer phase.  
-2. Set the TPR such that it will send the illegal packet:CE packet every (5 ± 3) seconds after the first XCE data packet.  
+2. Set the TPR such that it will send the illegal packet: CE packet every (5 ± 3) seconds after the first XCE data packet.  
 3. The PTxDUT is expected to remove power $\mathsf { t } _ { \mathrm { t e r m i n a t e } }$ after receiving illegal packet.
 
 ## 12.4.14.5 Test Result
@@ -7310,7 +7310,7 @@ Refer to Section 3.6, Inconclusive tests for a list of conditions that would re
 
 ## 12.4.16.1 Purpose
 
-The purpose of this test is to verify that thePTxDUT, after completing the power throttling and reaching a safe power level, respond with ATN and report the updated negotiable power levels (using PTx ECAP data packet) to PRx within tcapupdate.
+The purpose of this test is to verify that the PTxDUT, after completing the power throttling and reaching a safe power level, respond with ATN and report the updated negotiable power levels (using PTx ECAP data packet) to PRx within tcapupdate.
 
 ![](images/9b91937098fdebe456c02c88547bd84a0503233d4df1761c07246acddf6eecd5.jpg)
 
@@ -7430,7 +7430,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 
 The test passes if and only if the following are met:
 
-l In response to CAL\_CAPTURE from the TPR for each Calibration power level, the PTxDUT sends CAL\_CAPTURE\_ RSP[ Status = 0 (ACEPTED) ]  
+l In response to CAL\_CAPTURE from the TPR for each Calibration power level, the PTxDUT sends CAL\_CAPTURE\_RSP[ Status = 0 (ACEPTED) ]  
 l In response to CAL\_OP[ COMMIT ] from the TPR, the PTxDUT sends CAL\_OP\_RSP[ Status = 0 (ACCEPTED) ].  
 l At any time the PTxDUT sends CAL\_ENTER\_RSP:  
 l CAL\_ENTER\_RSP[ Parameter A ≥ 80 ]  
@@ -7505,7 +7505,7 @@ l In step 4, the PTxDUT reports MODECAP[ CPM support = ONE ]
 ## OR
 
 l Criteria (B)  
-l In response to CAL\_CAPTURE from the TPR for each Calibration power level, the PTxDUT sends CAL\_CAPTURE\_ RSP[ Status = 0 (ACCEPTED) ]  
+l In response to CAL\_CAPTURE from the TPR for each Calibration power level, the PTxDUT sends CAL\_CAPTURE\_RSP[ Status = 0 (ACCEPTED) ]  
 l In response to CAL\_OP[ COMMIT ] from the TPR, the PTxDUT sends CAL\_OP\_RSP[ Status = 0 (ACCEPTED) ].  
 l At any time the PTxDUT sends CAL\_ENTER\_RSP:  
 l CAL\_ENTER\_RSP[ Parameter A ≥ 80 ]  
@@ -8179,7 +8179,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 
 The test passes if and only if the PTxDUT removes power transfer as indicated by $\mathrm { { U } } _ { \mathrm { { r } } 0 }$ dropping below the 200 mV (pkpk) level within the timeouts below.
 
-<table><tr><td>Muted Data Packet</td><td>Power Signal removal timeout measured from end of PTx XID packet</td></tr><tr><td>XCE</td><td>within 2000ms ≤ txce_timeout ≤ 2100ms</td></tr><tr><td>PLA</td><td>within 7600ms ≤ tpla_timeout≤ 8400ms</td></tr></table>
+<table><tr><td>Muted Data Packet</td><td>Power Signal removal timeout measured from end of PTx XID packet</td></tr><tr><td>XCE</td><td>within 2000ms ≤ txce_timeout ≤ 2100ms</td></tr><tr><td>PLA</td><td>within 7600ms ≤ tpla_timeout ≤ 8400ms</td></tr></table>
 
 ## FAIL:
 
@@ -8361,7 +8361,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), PTx is expected to reply with its EDS packet.  
 3. Let system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. After the TPR completes GET\_CERTIFICATE, allow the PTxDUT to send ATN to which the TPR responds with DSR/POLL.  
 6. Allow the PTxDUT to respond with its CERTIFICATE and the TPR to ACK it until sending is completed.  
 7. Set the TPR to send CHALLENGE for slot 0.  
@@ -8424,9 +8424,9 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 ## 12.6.2.4 Test Procedure
 
 1. Let the system proceed to the negotiation phase.  
-2. Set the TPR to send EDS(Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
+2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. After the TPR completes GET\_CERTIFICATE, allow the PTxDUT to send ATN to which TPR responds with DSR/POLL,  
 6. Allow the PTxDUT to respond with its CERTIFICATE.  
 7. Set the TPR to reply error SDSR:ERR\_BUSY to S-ADT.  
@@ -8483,7 +8483,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. Allow the PTxDUT to respond with its CERTIFICATE and the TPR to ACK it until sending is completed.  
 6. Set the TPR to send CHALLENGE for slot 0.  
 7. Set the TPR to purposely send a wrong CRC value on S-ADC[request=3, Parameter =3].  
@@ -8540,7 +8540,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. After the TPR completes GET\_CERTIFICATE, allow the PTxDUT to send ATN to which TPR responds with DSR/POLL.  
 6. After the TPR SDR/ACKs the SADC/open, set the TPR to initiate cloak and to always respond CLOAK-F to FSK-ATN during cloak.  
 7. After 2 cycles of tcloak-cloak ping, set the TPR to initiate exit cloak by sending REPORT[PRx ID] and then set the TPR to send GET[PTx XID].  
@@ -8601,7 +8601,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. After the TPR completes GET\_CERTIFICATE, allow the PTxDUT to send ATN to which the TPR responds with DSR/POLL.  
 6. Allow the PTxDUT to respond with its CERTIFICATE and the TPR to ACK it until sending is completed.  
 7. Set the TPR to send CHALLENGE for slot 0.  
@@ -8658,9 +8658,9 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 ## 12.6.6.4 Test Procedure
 
 1. Let the system proceed to the negotiation phase.  
-2. Set the TPR to send EDS(Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
+2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. After the TPR completes GET\_CERTIFICATE, allow the PTxDUT to send ATN to which the TPR responds with DSR/POLL.  
 6. Allow the PTxDUT to respond with its CERTIFICATE and the TPR to ACK it until sending is completed.  
 7. Set the TPR to send CHALLENGE for slot 0.  
@@ -8719,7 +8719,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. After the TPR completes GET\_CERTIFICATE, allow the PTxDUT to send ATN to which the TPR responds with DSR/POLL.  
 6. Allow the PTxDUT to respond with its CERTIFICATE.  
 7. Set the TPR to report an error to the sender using S-DSR with ERR\_CRC code after it receives the SADC [Request=3, Parameter=3].  
@@ -8776,7 +8776,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. Set the TPR to send repeating S-ADT/even payload packet 3x on the same stream number.  
 6. Set the TPR to close the stream with a CRC16 considering only one of the repeated payload packet.  
 7. The PTxDUT is expected to reply FSK-ACK to all S-ADT and S-DSR[ACK] to S-ADC, to indicate only one of the repeated payload is considered.
@@ -8833,7 +8833,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 1. Let the system proceed to the negotiation phase.  
 2. Set the TPR to send EDS (Qi Authentication enabled), the PTxDUT is expected to reply with its EDS packet.  
 3. Let the system proceed to power transfer phase.  
-4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream:Qi Authentication during power transfer phase.  
+4. Set the TPR to send GET\_CERTIFICATE for slot 0 through extended data stream: Qi Authentication during power transfer phase.  
 5. Set the TPR to send the S-ADC[request=4] 2x, then S-ADT payload and SADC[request=3].  
 6. The PTxDUT is expected to SDSR[ACK] repeated S-ADC.
 
@@ -8894,23 +8894,23 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 
 1. Let the system proceed to the negotiation phase.  
 2. Let the TPR send a GET data packet with the parameter set to 0.  
-3. Let the TPR record the first incoming XID data packet as $G _ { 0 }$ with a timeout of .t,esponsetimeout  
+3. Let the TPR record the first incoming XID data packet as $G _ { 0 }$ with a timeout of tresponsetimeout  
 4. Let the TPR send a GET data packet with the parameter set to 2.  
-5. Let the TPR record the first incoming INV data packet as $G _ { 2 }$ with a timeout of .t,esponsetimeout  
+5. Let the TPR record the first incoming INV data packet as $G _ { 2 }$ with a timeout of tresponsetimeout  
 6. Let the TPR send a GET data packet with the parameter set to 3.  
-7. Let the TPR record the first incoming PLAP data packet as $G _ { 3 }$ with a timeout of .t,esponsetimeout  
+7. Let the TPR record the first incoming PLAP data packet as $G _ { 3 }$ with a timeout of tresponsetimeout  
 8. Let the TPR send a GET data packet with the parameter set to 4.  
-9. Let the TPR record the first incoming ECAP data packet as $G _ { 4 }$ with a timeout of .t,esponsetimeout  
+9. Let the TPR record the first incoming ECAP data packet as $G _ { 4 }$ with a timeout of tresponsetimeout  
 10. Let the TPR send a GET data packet with the parameter set to 7.  
-11. Let the TPR record the first incoming KEST data packet as $G _ { 7 }$ with a timeout of .t,esponsetimeout  
+11. Let the TPR record the first incoming KEST data packet as $G _ { 7 }$ with a timeout of tresponsetimeout  
 12. Let the TPR send a GET data packet with the parameter set to 9.  
-13. Let the TPR record the first incoming ERR data packet as $G _ { 9 }$ with a timeout of .t,esponsetimeout  
+13. Let the TPR record the first incoming ERR data packet as $G _ { 9 }$ with a timeout of tresponsetimeout  
 14. Let the system proceed to the power transfer phase.  
 15. Let the TPR send a GET data packet with the parameter set to 5.  
-16. Let the TPR record the first incoming RCS data packet as $G _ { 5 }$ with a timeout of .t,esponsetimeout  
+16. Let the TPR record the first incoming RCS data packet as $G _ { 5 }$ with a timeout of tresponsetimeout  
 17. Let the TPR send a GET data packet with the parameter set to 6.  
-18. If the self-declaration form indicates support for the CHS data packet, execute the following steps: a. Let the TPR record the first incoming CHS data packet as $G _ { 6 }$ with a timeout of .t,esponsetimeout  
-19. If the self-declaration form does not indicate support for the CHS data packet, execute the following steps: a. Let the TPR record the first incoming NULL data packet as $G _ { 6 }$ with a timeout of .t,esponsetimeout
+18. If the self-declaration form indicates support for the CHS data packet, execute the following steps: a. Let the TPR record the first incoming CHS data packet as $G _ { 6 }$ with a timeout of tresponsetimeout  
+19. If the self-declaration form does not indicate support for the CHS data packet, execute the following steps: a. Let the TPR record the first incoming NULL data packet as $G _ { 6 }$ with a timeout of tresponsetimeout
 
 ## 12.7.1.5 Test Result
 
@@ -9028,7 +9028,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 
 ## PASS:
 
-The test passes if and only if the PTxDUTresponds to unsupported PROP data packets as below:
+The test passes if and only if the PTxDUT responds to unsupported PROP data packets as below:
 
 <table><tr><td>Phase</td><td>Response to unsupported PROP packet</td></tr><tr><td>Negotiation</td><td>ND</td></tr><tr><td>Power Transfer</td><td>No response</td></tr></table>
 
@@ -9979,7 +9979,7 @@ There are 2 positions required in this test:
 
 ## 14.2.3.4 Test procedure
 
-1. Power on PTx with its surface clear from TPR or RFO#MPP. Mate the PTxDUT and TPR and and let the PTxDUT initiate communications.  
+1. Power on PTx with its surface clear from TPR or RFO#MPP. Mate the PTxDUT and TPR and let the PTxDUT initiate communications.  
 2. For the same position above, use the corresponding TPR load percentage of the negotiable load power value reported by the PTxDUT [in ECAP (0x8F:1)]  
 3. Let the TPR operate at its target Load Power level (PRECT).  
 4. Wait up to maximum of 60 seconds or until control stabilises as defined in Global Procedure Definition.  
@@ -10295,7 +10295,7 @@ l Test has run for 30 minutes
 
 ## Pass
 
-The test passes if at at all times during the test, $\mathrm { { T } _ { F 0 } }$ does not exceed the maximum temperature defined below.
+The test passes if at all times during the test, $\mathrm { { T } _ { F 0 } }$ does not exceed the maximum temperature defined below.
 
 <table><tr><td>FO Type</td><td>Maximum temperature</td></tr><tr><td>MPP-RFO#3 Aluminium Foil</td><td>155°C</td></tr><tr><td>MPP-RFO#4 Aluminium Disc</td><td>90°C</td></tr></table>
 
@@ -10372,7 +10372,7 @@ l $\mathrm { { T } _ { F O } }$ exceeds the RFO's temperature limit
 
 ## 14.2.8.5.1 Pass
 
-The test passes if and only if the temperature of the Foreign Object does not exceed the RFO's temperature limit at any time during in the test.
+The test passes if and only if the temperature of the Foreign Object does not exceed the RFO's temperature limit at any time during the test.
 
 ## 14.2.8.6 Additional Tests
 
@@ -10887,7 +10887,7 @@ NOTE: Test can be terminated if PTxDUT shuts down power delivery after RFO is 
 
 ## 14.2.16.5.1 Pass
 
-The test passes if at at all times during the test, the RFO does not exceed its temperature limit.
+The test passes if at all times during the test, the RFO does not exceed its temperature limit.
 
 ## 14.2.16.6 Additional Tests
 
@@ -11110,7 +11110,7 @@ Mate the PTxDUT and the TPR as described in Section 3.5.1, Active Referencing us
 8. Wait for a minimum of 60 seconds or until the PTxDUT to initiate the renegotiation sequence, and let the TPR complete the renegotiation sequence  
 9. If initiated, let the TPR complete the renegotiation sequence  
 10. Remove the applied POFFSET and configure the TPR to send PPR,est = PPR and Prect,est = Prect  
-11. Record the Negotiable Load Power in the ECAP data packet obtained n step 9 as RENEG\_POWER  
+11. Record the Negotiable Load Power in the ECAP data packet obtained in step 9 as RENEG\_POWER  
 12. Let the TPR request dPLoss Calibration Parameters and save the dPCAL\_PARAM data packet sent by the PTxDUT
 
 ## 14.2.20.5 Test results
@@ -11353,7 +11353,7 @@ l MODE2 = A power mode in which Potential Load Power is set to 25 W
 
 4. Configure the TPR to send MSR[Session Preference = 1, Main Mode = MODE1]
 
-5. Place the the TPR on the PTxDUT and proceed to the power transfer phase
+5. Place the TPR on the PTxDUT and proceed to the power transfer phase
 
 6. Perform Delta Ploss calibration
 
